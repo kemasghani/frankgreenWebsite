@@ -21,6 +21,17 @@
     "banner_main_yMkx68": {
       "type": "banner-main",
       "blocks": {
+        "slide_nBHWH4": {
+          "type": "slide",
+          "settings": {
+            "content_type": "image",
+            "background_image": "shopify://shop_images/web-banner-Lip-Holder-20_34oz.jpg",
+            "heading": "Special Gift Box",
+            "description": "34oz",
+            "button_text": "Shop Now",
+            "button_link": ""
+          }
+        },
         "slide_dMxRUc": {
           "type": "slide",
           "settings": {
@@ -100,6 +111,7 @@
         }
       },
       "block_order": [
+        "slide_nBHWH4",
         "slide_dMxRUc",
         "slide_ic9y76",
         "slide_CEJyaU",
