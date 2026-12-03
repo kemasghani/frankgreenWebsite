@@ -27,9 +27,9 @@
             "content_type": "image",
             "background_image": "shopify://shop_images/web-banner-Lip-Holder-20_34oz.jpg",
             "heading": "Special Gift Box",
-            "description": "34oz",
+            "description": "34oz & 20oz",
             "button_text": "Shop Now",
-            "button_link": ""
+            "button_link": "shopify://products/frank-green-special-gift-box-20oz"
           }
         },
         "slide_dMxRUc": {
