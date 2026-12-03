@@ -21,6 +21,17 @@
     "banner_main_yMkx68": {
       "type": "banner-main",
       "blocks": {
+        "slide_dMxRUc": {
+          "type": "slide",
+          "settings": {
+            "content_type": "image",
+            "background_image": "shopify://shop_images/web-banner-hampers-box-isi-1-tumbler.jpg",
+            "heading": "Special Gift Box",
+            "description": "20oz",
+            "button_text": "Shop Now",
+            "button_link": "shopify://products/frank-green-special-gift-box-20oz"
+          }
+        },
         "slide_ic9y76": {
           "type": "slide",
           "settings": {
@@ -52,18 +63,6 @@
             "description": "Limited Edition",
             "button_text": "Shop Now",
             "button_link": "shopify://collections/chrome-zone"
-          }
-        },
-        "slide_4kQfbK": {
-          "type": "slide",
-          "disabled": true,
-          "settings": {
-            "content_type": "image",
-            "background_image": "shopify://shop_images/banner-web-afgan_jpg.jpg",
-            "heading": "Afgan Collectible Items",
-            "description": "",
-            "button_text": "Pre-Order Now!",
-            "button_link": "shopify://collections/afgan-collectible"
           }
         },
         "slide_wg89Qk": {
@@ -101,10 +100,10 @@
         }
       },
       "block_order": [
+        "slide_dMxRUc",
         "slide_ic9y76",
         "slide_CEJyaU",
         "slide_JbPEki",
-        "slide_4kQfbK",
         "slide_wg89Qk",
         "slide_dHUQje",
         "slide_hGYmFT"
