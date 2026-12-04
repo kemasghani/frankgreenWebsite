@@ -12,7 +12,7 @@
     "custom_liquid_m9mFTi": {
       "type": "custom-liquid",
       "settings": {
-        "custom_liquid": "<style>\n  .tpo_option-set-container:has(+ .tpo_total-additional-price-wrapper.tpo_hidden){\n  margin-bottom:0 !important;\n  }\n  .product__info-container>*+*{\n  margin:0; \n  }\n  .tpo_option-container{\n  margin-top:5px;\n  margin-bottom:0;\n  } \n  .product-form__submit{\n  background-color:#08943c !important;\n  } \n  .product__info-container>*+* {\n      margin: 0 !important;\n  }\n  .product__info-container{\n  margin: 0 !important;\n  }\n  .tpo_button_option_value{\n  font-size:1.1rem;\n  }\n  .product__description{\n      text-align: left;\n      font-size: 1.2rem;\n  }\n  .accordion__content{\n      font-size: 1.2rem;\n  }\n  .pplrlabel{\n    font-size:1.3rem;\n  } \n  .pplrgcolor {\n      display: flex;\n      flex-wrap: nowrap;\n      overflow-x: auto;\n      overflow: visible;\n      gap: 5px;\n      scrollbar-width: thin;\n  }\n.pplr-swatch-element.img_dropdown .swtooltip span {\ndisplay:none;\n}\n  .pplrlabel{\n  align-item:left;\n  } \n  .pplr-swatch-main {\n      display: inline-flex;\n      flex-shrink: 0;\n  }\n  .pplr-swatch-element {\n    margin-top: 10px;\n    width: 35px;\n    height: 35px;\n    display: inline-block;\n  }\n  .pplr-drop-item {\n    font-size:1.2rem;\n  }\n  .price__container{\n    padding-bottom: 10px;\n  }\n  .card__heading{\n    font-size:1.3rem;\n  }\n  .arkesant{\n    font-size:0.8rem;\n  }\n  .card-information .price__regular{\n    font-size:0.9rem;\n  }\n  .ppdata{\n    margin-top:30px;\n  }\n  .product__tax{\n    display:none;} \n    @media (max-width: 768px) {\n      [id^=\"shopify-section-template--23686114836755__custom_liquid_m9mFTi\"] {\n        display: none;\n      }\n    } \n    \n  </style>",
+        "custom_liquid": "<style>\n  .tpo_option-set-container:has(+ .tpo_total-additional-price-wrapper.tpo_hidden){\n  margin-bottom:0 !important;\n  }\n  .product__info-container>*+*{\n  margin:0; \n  }\n  .tpo_option-container{\n  margin-top:5px;\n  margin-bottom:0;\n  } \n  .product-form__submit{\n  background-color:#08943c !important;\n  } \n  .product__info-container>*+* {\n      margin: 0 !important;\n  }\n  .product__info-container{\n  margin: 0 !important;\n  }\n  .tpo_button_option_value{\n  font-size:1.1rem;\n  }\n  .product__description{\n      text-align: left;\n      font-size: 1.2rem;\n  }\n  .accordion__content{\n      font-size: 1.2rem;\n  }\n  .pplrlabel{\n    font-size:1.3rem;\n  } \n  .pplrgcolor {\n      display: flex;\n      flex-wrap: nowrap;\n      overflow-x: auto;\n      overflow: visible;\n      gap: 5px;\n      scrollbar-width: thin;\n  }\n\n  .pplrlabel{\n  align-item:left;\n  } \n  .pplr-swatch-main {\n      display: inline-flex;\n      flex-shrink: 0;\n  }\n  .pplr-swatch-element {\n    margin-top: 10px;\n    width: 35px;\n    height: 35px;\n    display: inline-block;\n  }\n  .pplr-drop-item {\n    font-size:1.2rem;\n  }\n  .price__container{\n    padding-bottom: 10px;\n  }\n  .card__heading{\n    font-size:1.3rem;\n  }\n  .arkesant{\n    font-size:0.8rem;\n  }\n  .card-information .price__regular{\n    font-size:0.9rem;\n  }\n  .ppdata{\n    margin-top:30px;\n  }\n  .product__tax{\n    display:none;} \n    @media (max-width: 768px) {\n      [id^=\"shopify-section-template--23686114836755__custom_liquid_m9mFTi\"] {\n        display: none;\n      }\n    } \n    \n  </style>",
         "color_scheme": "scheme-2",
         "padding_top": 84,
         "padding_bottom": 0
@@ -38,13 +38,6 @@
           "type": "price",
           "settings": {}
         },
-        "custom_liquid_xEJTxX": {
-          "type": "custom_liquid",
-          "disabled": true,
-          "settings": {
-            "custom_liquid": "<div class=\"custom3-product-switcher-wrapper\">\n  <div class=\"custom3-title\">Choose Size</div>\n  <div class=\"custom3-product-switcher\">\n    <a href=\"/products/ceramic-reusable-bottle-buttermilk\" class=\"custom3-switcher-button {% if product.handle == 'ceramic-reusable-cup-475-ml' %}custom3-active{% endif %}\">\n      20oz | 295 ml\n    </a>\n    <a href=\"/products/ceramic-reusable-bottle-cloud-buttermilk\" class=\"custom3-switcher-button {% if product.handle == 'ceramic-reusable-bottle-595-ml' %}custom3-active{% endif %}\">\n      34oz | 1 Ltr\n    </a>\n    <a href=\"/products/ceramic-reusable-bottle-buttermilk-1\" class=\"custom3-switcher-button {% if product.handle == 'ceramic-reusable-bottle-1-ltr' %}custom3-active{% endif %}\">\n      68oz | 2 Ltr\n    </a>\n  </div>\n</div>\n\n<style>\n.custom3-product-switcher-wrapper {\n  margin-bottom: 20px;\n}\n\n.custom3-title {\n  font-size: 1.3rem; \n  margin-bottom: 5px;\n  color: #000000;\n}\n\n.custom3-product-switcher {\n  display: flex;\n  gap: 10px;\n  justify-content: flex-start; /* Aligns buttons to the left */\n  flex-wrap: wrap; /* Ensures buttons wrap if needed on smaller screens */\n}\n\n.custom3-switcher-button {\n  padding: 8px 16px; /* Adjusted size */\n  border-radius: 5px;\n  background-color: #e8e8e8; /* Slightly lighter background */\n  border: 1px solid #000; /* Thin black border */\n  color: #333;\n  text-decoration: none;\n  font-weight: 400; /* Text weight */\n  font-size: 1rem; /* Default font size */\n  transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease;\n  white-space: nowrap; /* Prevents text from wrapping inside buttons */\n  min-width: 100px; /* Set a minimum width to match the widest button */\n  display: inline-flex;\n  justify-content: center; /* Center content inside the button */\n  margin-bottom: 10px;\n}\n\n.custom3-switcher-button:hover {\n  background-color: #dcdcdc; /* Slightly darker on hover */\n}\n\n.custom3-switcher-button.custom3-active {\n  background-color: #1f1f1f; /* Blackish background for active button */\n  color: #fff; /* White text for active button */\n  border-color: #555; /* Slightly darker border for active button */\n}\n\n/* Mobile Styles */\n@media (max-width: 768px) {\n  .custom3-switcher-button {\n    font-size: 1rem; /* Font size on mobile */\n    padding: 6px 12px; /* Smaller padding for mobile */\n    min-width: 120px; /* Adjust width for mobile to fit smaller screens */\n  }\n\n  .custom3-product-switcher {\n    gap: 5px; /* Reduce gap between buttons on mobile */\n  }\n}\n</style>"
-          }
-        },
         "share": {
           "type": "share",
           "disabled": true,
@@ -62,7 +55,6 @@
         },
         "zepto_product_personalizer_product_personalizer_page_pAAHm8": {
           "type": "shopify://apps/zepto-product-personalizer/blocks/product_personalizer_page/7411210d-7b32-4c09-9455-e129e3be4729",
-          "disabled": true,
           "settings": {
             "product": "{{product}}"
           }
@@ -136,9 +128,6 @@
             "icu-product-selector": "#CartDrawer-CartItems",
             "icu-product-action": "after",
             "icu-product-refresh-code": "document.querySelector('.nudge-offer').remove(); \ndocument.querySelector('.nudge-offer').remove(); ajaxCart.load(); InCartUpsell.prototype.findOfferWhenReady();",
-            "icu-add-on-selector": "",
-            "icu-add-on-action": "before",
-            "icu-add-on-atc-selector": "",
             "icu-product-show-currency-code": true
           }
         }
@@ -146,7 +135,6 @@
       "block_order": [
         "title",
         "price",
-        "custom_liquid_xEJTxX",
         "share",
         "variant_picker_LjPwDa",
         "zepto_product_personalizer_product_personalizer_page_pAAHm8",
@@ -164,7 +152,9 @@
         ".product__title h1 {font-size: 3rem; font-weight: 600;}",
         ".product__media,.product__media-list {background-color: #f3f3f3 !important; border: none;}",
         ".pplrimage {margin: 0;}",
-        ".swtooltip span {}",
+        ".swtooltip {z-index: 9999; pointer-events: none;}",
+        ".swtooltip span {font-size: 1rem;}",
+        ".thumbnail-slider {display: none !important;}",
         ".pplr-drop-item {font-size: 1rem;}",
         "#Slider-Gallery-template--23686114836755 > li:nth-child(2) {display: none;}",
         "@media (max-width: 480px) {.product__title h1 {font-size: 1.5rem; } .pplr-swatch-element {border: none; width: 28px; height: 28px; }}"
@@ -178,10 +168,10 @@
         "gallery_layout": "thumbnail_slider",
         "media_position": "left",
         "image_zoom": "none",
-        "mobile_thumbnails": "hide",
+        "mobile_thumbnails": "show",
         "hide_variants": true,
         "enable_video_looping": false,
-        "padding_top": 16,
+        "padding_top": 0,
         "padding_bottom": 0
       }
     },
